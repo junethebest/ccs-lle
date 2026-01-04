@@ -1,0 +1,3 @@
+/home/undergraduate/VC_ZhengShangjun/middlebury_test/Couch-perfect/im1E.png /home/undergraduate/VC_ZhengShangjun/middlebury_test/Couch-perfect/im0.png /home/undergraduate/VC_ZhengShangjun/middlebury_test/Couch-perfect/im1.png
+/home/undergraduate/VC_ZhengShangjun/middlebury_test/Jadeplant-perfect/im1E.png /home/undergraduate/VC_ZhengShangjun/middlebury_test/Jadeplant-perfect/im0.png /home/undergraduate/VC_ZhengShangjun/middlebury_test/Jadeplant-perfect/im1.png
+/home/undergraduate/VC_ZhengShangjun/middlebury_test/Mask-perfect/im1E.png /home/undergraduate/VC_ZhengShangjun/middlebury_test/Mask-perfect/im0.png /home/undergraduate/VC_ZhengShangjun/middlebury_test/Mask-perfect/im1.png
